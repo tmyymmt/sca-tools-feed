@@ -2,6 +2,56 @@
   {
     "tool_id": "yamory",
     "tool_name": "Yamory",
+    "version": "2026-11-10",
+    "published_at": "2026-11-10T00:00:00Z",
+    "url": "https://yamory.io/news/NewService-ClaudeMythos",
+    "summary": "アシュアード、Claude Mythosを活用した「AI総合サイバーリスク診断」の提供を開始",
+    "body": "",
+    "category": "feature"
+  },
+  {
+    "tool_id": "yamory",
+    "tool_name": "Yamory",
+    "version": "2026-10-30",
+    "published_at": "2026-10-30T00:00:00Z",
+    "url": "https://yamory.io/news/SentanKyoiku-202612",
+    "summary": "「月刊 先端教育 12月号」に掲載されました",
+    "body": "",
+    "category": "feature"
+  },
+  {
+    "tool_id": "yamory",
+    "tool_name": "Yamory",
+    "version": "2026-10-29",
+    "published_at": "2026-10-29T00:00:00Z",
+    "url": "https://yamory.io/news/NHK-20261028",
+    "summary": "「NHK（2026年10月28日）」で放送されました",
+    "body": "",
+    "category": "feature"
+  },
+  {
+    "tool_id": "yamory",
+    "tool_name": "Yamory",
+    "version": "2026-10-27",
+    "published_at": "2026-10-27T00:00:00Z",
+    "url": "https://yamory.io/news/yomiuri-20261027",
+    "summary": "「読売新聞（2026年10月27日朝刊）」に掲載されました",
+    "body": "",
+    "category": "feature"
+  },
+  {
+    "tool_id": "yamory",
+    "tool_name": "Yamory",
+    "version": "2026-10-27",
+    "published_at": "2026-10-27T00:00:00Z",
+    "url": "https://yamory.io/news/asahi-20261027",
+    "summary": "「テレビ朝日 ANN NEWS（2026年10月27日）」で放送されました",
+    "body": "",
+    "category": "feature"
+  },
+  {
+    "tool_id": "yamory",
+    "tool_name": "Yamory",
     "version": "2026-10-30",
     "published_at": "2026-10-30T00:00:00Z",
     "url": "https://yamory.io/news_PHP_report",
