@@ -2,6 +2,16 @@
   {
     "tool_id": "yamory",
     "tool_name": "Yamory",
+    "version": "2026-11-16",
+    "published_at": "2026-11-16T00:00:00Z",
+    "url": "https://yamory.io/news/sapporo_drug_store",
+    "summary": "株式会社サッポロドラッグストアー様がyamoryを導入",
+    "body": "",
+    "category": "announcement"
+  },
+  {
+    "tool_id": "yamory",
+    "tool_name": "Yamory",
     "version": "2026-11-10",
     "published_at": "2026-11-10T00:00:00Z",
     "url": "https://yamory.io/news/NewService-ClaudeMythos",

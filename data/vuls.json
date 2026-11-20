@@ -2,6 +2,26 @@
   {
     "tool_id": "vuls",
     "tool_name": "Vuls",
+    "version": "v0.43.0",
+    "published_at": "2026-11-17T07:11:11Z",
+    "url": "https://github.com/future-architect/vuls/releases/tag/v0.43.0",
+    "summary": "v0.43.0",
+    "body": "## Changelog\n* 5ab58516f67bb9713ffdc4ff80df670e631cac26 chore(deps): bump the trivy group across 1 directory with 2 updates (#2694)\n* 49064a4b98765492a2ef69c214b65a2ca8cb1beb feat(scanner): fill Windows package vendors from the registry output passed to ParseInstalledPkgs (#2698)\n* 07011e4160fb72a1512425831ab99b98b13ef18d chore(deps): bump the all group across 1 directory with 8 updates (#2705)\n* 87880122fac6533070995047549f4fccf01c773a chore(deps): bump the others group across 1 directory with 10 updates (#2706)\n* 3b5c8af22046db57c34a629e7fcb6d0e498d311f chore(deps): bump vuls2 and vuls-data-update for fortinet-fortisase-sovereign RangeType (#2704)\n* 9c64b0330431cde9b4acf6673ee25006636e5387 chore(deps): bump the go_modules group across 1 directory with 2 updates (#2703)\n* 184c7aae3d340ec6242216cc6bd3b9cc87aada0d chore(deps): bump vuls2 and vuls-data-update for CPE wildcard queries (#2700)\n* 031f637cadf5f0c26b3387578172d9c8aa4afcd6 fix(detector): close the Trivy Java DB client after library detection (#2691)\n* 77fe32ebe46fd3aec4bf897e14c3057f23741839 fix(detector/vuls2): judge CPE confidence from the CVE's own matches (#2688)\n* 9fbb4be9e0defe9ed4fa64aee7613d0293517b6f chore(deps): bump  go to 1.27.3 and the trivy group (#2674)\n* ced001e691696e5b538ad291153b705598123789 feat(detector): add -trivy-skip-db-update option (#2689)\n\n",
+    "category": "other"
+  },
+  {
+    "tool_id": "vuls",
+    "tool_name": "Vuls",
+    "version": "v0.43.0-rc.1",
+    "published_at": "2026-11-17T06:40:09Z",
+    "url": "https://github.com/future-architect/vuls/releases/tag/v0.43.0-rc.1",
+    "summary": "v0.43.0-rc.1",
+    "body": "## Changelog\n* 5ab58516f67bb9713ffdc4ff80df670e631cac26 chore(deps): bump the trivy group across 1 directory with 2 updates (#2694)\n* 49064a4b98765492a2ef69c214b65a2ca8cb1beb feat(scanner): fill Windows package vendors from the registry output passed to ParseInstalledPkgs (#2698)\n* 07011e4160fb72a1512425831ab99b98b13ef18d chore(deps): bump the all group across 1 directory with 8 updates (#2705)\n* 87880122fac6533070995047549f4fccf01c773a chore(deps): bump the others group across 1 directory with 10 updates (#2706)\n* 3b5c8af22046db57c34a629e7fcb6d0e498d311f chore(deps): bump vuls2 and vuls-data-update for fortinet-fortisase-sovereign RangeType (#2704)\n* 9c64b0330431cde9b4acf6673ee25006636e5387 chore(deps): bump the go_modules group across 1 directory with 2 updates (#2703)\n* 184c7aae3d340ec6242216cc6bd3b9cc87aada0d chore(deps): bump vuls2 and vuls-data-update for CPE wildcard queries (#2700)\n* 031f637cadf5f0c26b3387578172d9c8aa4afcd6 fix(detector): close the Trivy Java DB client after library detection (#2691)\n* 77fe32ebe46fd3aec4bf897e14c3057f23741839 fix(detector/vuls2): judge CPE confidence from the CVE's own matches (#2688)\n* 9fbb4be9e0defe9ed4fa64aee7613d0293517b6f chore(deps): bump  go to 1.27.3 and the trivy group (#2674)\n* ced001e691696e5b538ad291153b705598123789 feat(detector): add -trivy-skip-db-update option (#2689)\n\n",
+    "category": "other"
+  },
+  {
+    "tool_id": "vuls",
+    "tool_name": "Vuls",
     "version": "v0.42.0",
     "published_at": "2026-10-15T05:32:40Z",
     "url": "https://github.com/future-architect/vuls/releases/tag/v0.42.0",
