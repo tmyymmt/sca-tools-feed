@@ -2,6 +2,26 @@
   {
     "tool_id": "yamory",
     "tool_name": "Yamory",
+    "version": "2026-11-25",
+    "published_at": "2026-11-25T00:00:00Z",
+    "url": "https://yamory.io/news/yomiuri-20261121",
+    "summary": "「読売新聞（2026年11月21日朝刊）」に掲載されました",
+    "body": "",
+    "category": "feature"
+  },
+  {
+    "tool_id": "yamory",
+    "tool_name": "Yamory",
+    "version": "2026-11-25",
+    "published_at": "2026-11-25T00:00:00Z",
+    "url": "https://yamory.io/news/Nikkei-20261118",
+    "summary": "「日経新聞 電子版（2026年11月18日朝刊）」に掲載されました",
+    "body": "",
+    "category": "feature"
+  },
+  {
+    "tool_id": "yamory",
+    "tool_name": "Yamory",
     "version": "2026-11-16",
     "published_at": "2026-11-16T00:00:00Z",
     "url": "https://yamory.io/news/sapporo_drug_store",
