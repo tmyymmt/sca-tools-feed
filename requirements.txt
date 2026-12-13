@@ -2,6 +2,6 @@ requests>=2.34.2
 feedgen>=0.9.0
 PyYAML>=6.0.4
 beautifulsoup4>=4.15.0
-lxml>=6.1.0
+lxml>=6.2.1
 Markdown>=3.11.4
 playwright>=1.65.3
