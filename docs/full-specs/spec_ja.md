@@ -84,7 +84,7 @@ SBOMの生成・管理のみを行うツールは調査対象外とする。参�
 | 対象種別 | 方法 |
 |---|---|
 | GitHub OSS（Trivy 等） | GitHub Actions + GitHub Releases API（構造化データ取得可） |
-| SaaS（FutureVuls） | GitHub Actions + HTMLスクレイピング |
+| SaaS（FutureVuls） | GitHub Actions + HTMLスクレイピング（一覧のリンクは `20261202/` のような相対パスの場合があるため、一覧URL基準で解決し重複排除する） |
 | SaaS（Yamory） | GitHub Actions + Playwright（ヘッドレス Chromium） |
 
 ### GitHub Releases API

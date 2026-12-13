@@ -154,3 +154,22 @@ def test_collect_yamory_returns_empty_on_error():
     )
     entries = collect_yamory()
     assert entries == []
+
+
+@responses.activate
+def test_collect_futurevuls_resolves_relative_links_and_dedupes():
+    html = """
+    <html><body>
+    <a href="../en/releasenotes/">English</a>
+    <a href="20260224/">2026-02-24</a>
+    <a href="20260224/">2026-02-24</a>
+    <a href="20260101_hotfix/">2026-01-01 [Hotfix]</a>
+    </body></html>
+    """
+    responses.add(responses.GET, "https://help.vuls.biz/releasenotes/", body=html, status=200)
+    _add_futurevuls_page_mocks()
+    entries = collect_futurevuls()
+    assert [e.url for e in entries] == [
+        "https://help.vuls.biz/releasenotes/20260224/",
+        "https://help.vuls.biz/releasenotes/20260101_hotfix/",
+    ]
