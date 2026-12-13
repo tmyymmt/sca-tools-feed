@@ -2,6 +2,7 @@ import logging
 import re
 from datetime import datetime, timezone
 from typing import List
+from urllib.parse import urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
@@ -50,9 +51,18 @@ def collect_futurevuls() -> List[ReleaseEntry]:
     soup = BeautifulSoup(resp.text, "lxml")
     entries = []
 
-    for link in soup.find_all("a", href=re.compile(r"^/releasenotes/\d")):
-        href = link.get("href", "")
-        url = f"{BASE_URL}{href}"
+    seen = set()
+    for link in soup.find_all("a", href=True):
+        raw_href = link.get("href", "")
+        # サイト改修により相対パス(例: "20261202/")になったため、絶対URLに解決してから判定する
+        url = urljoin(INDEX_URL, raw_href)
+        parsed = urlparse(url)
+        if parsed.netloc != urlparse(BASE_URL).netloc:
+            continue
+        href = parsed.path
+        if not re.match(r"^/releasenotes/\d", href) or url in seen:
+            continue
+        seen.add(url)
         title = link.get_text(strip=True)
 
         # タイトルから日付を抽出: "2026-02-24" 形式

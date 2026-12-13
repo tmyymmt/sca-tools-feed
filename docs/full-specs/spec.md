@@ -84,7 +84,7 @@ Feeds are categorized by release type, also used for filtering:
 | Target Type | Method |
 |---|---|
 | GitHub OSS (Trivy, etc.) | GitHub Actions + GitHub Releases API (structured data) |
-| SaaS (FutureVuls) | GitHub Actions + HTML scraping |
+| SaaS (FutureVuls) | GitHub Actions + HTML scraping (index links may be relative, e.g. `20261202/`; they are resolved against the index URL and deduplicated) |
 | SaaS (Yamory) | GitHub Actions + Playwright (headless Chromium) |
 
 ### GitHub Releases API
