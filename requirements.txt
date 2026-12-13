@@ -4,4 +4,4 @@ PyYAML>=6.0.2
 beautifulsoup4>=4.12.3
 lxml>=6.1.0
 Markdown>=3.5.0
-playwright>=1.44.0
+playwright>=1.65.3
