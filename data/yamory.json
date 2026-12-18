@@ -2,6 +2,16 @@
   {
     "tool_id": "yamory",
     "tool_name": "Yamory",
+    "version": "2026-12-18",
+    "published_at": "2026-12-18T00:00:00Z",
+    "url": "https://yamory.io/news/security-report-2026",
+    "summary": "脆弱性管理クラウド「yamory」、 2026年セキュリティレポートを公開",
+    "body": "",
+    "category": "security"
+  },
+  {
+    "tool_id": "yamory",
+    "tool_name": "Yamory",
     "version": "2026-11-25",
     "published_at": "2026-11-25T00:00:00Z",
     "url": "https://yamory.io/news/yomiuri-20261121",
